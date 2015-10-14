@@ -10,7 +10,7 @@ Bibliotecas utilizadas:
 * Google Map API
 
 
-![App Screen](http://manoelneto.co/wp-content/uploads/2015/10/99Taxi.png)
+![App Screen](http://manoelneto.co/wp-content/uploads/2015/10/99Taxis.png)
 
 
 
