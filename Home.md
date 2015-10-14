@@ -9,6 +9,9 @@ Bibliotecas utilizadas:
 * Spring for Rest
 * Google Map API
 
+
 ![App Screen](http://manoelneto.co/wp-content/uploads/2015/10/99Taxi.png)
 
-[Manoel Neto](http://manoelneto.co)
+
+
+by [Manoel Neto](http://manoelneto.co)
